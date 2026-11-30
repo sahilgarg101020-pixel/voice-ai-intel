@@ -3653,6 +3653,33 @@
       "url": "https://releasebot.io/updates/categories/ai-voice-and-speech",
       "type": "tech",
       "status": "developing"
+    },
+    {
+      "id": "aws-transcribe-turbo",
+      "date": "2026-11-30",
+      "company": "AWS",
+      "headline": "Amazon Transcribe Turbo public preview: semantic+prosody turn-taking (~615ms, 5% interrupt), runtime hints, -14% EN streaming WER, no extra charge",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "deepl-aure-v2",
+      "date": "2026-11-30",
+      "company": "DeepL",
+      "headline": "DeepL Aure v2: end-to-end speech-to-speech translation, RL-trained start timing, -50% median delay, 6 languages",
+      "url": "https://www.verdict.co.uk/deepl-unveils-new-aure-v2/",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "eth-zurich-invisispeech-silent-speech",
+      "date": "2026-11-30",
+      "company": "ETH Zurich",
+      "headline": "InvisiSpeech intraoral sensor decodes tongue vibrations for silent voice commands (research)",
+      "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-29-nov-26",
+      "type": "tech",
+      "status": "new"
     }
   ],
   "themes": [
@@ -3880,8 +3907,13 @@
       "since": "2026-11-27",
       "direction": "up",
       "theme": "Outbound agent platforms become campaign + compliance systems (Retell Dialer, Convoso, Aircall): CRM write-back schema and default TCPA checks (DNC, reassigned numbers, calling hours) are the product; operators say humanlike voice no longer differentiates."
+    },
+    {
+      "since": "2026-11-30",
+      "direction": "up",
+      "theme": "Hyperscaler STT now bundles semantic/prosodic turn detection free (AWS Transcribe Turbo ~615ms/5%, Twilio smart turn GA); proprietary turn-detectors must beat the free default on buyers' own audio. Speech translation converges on learned 'when to speak' policies (DeepL Aure v2)."
     }
   ],
-  "last_run": "2026-11-27",
+  "last_run": "2026-11-30",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
