@@ -3680,6 +3680,42 @@
       "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-29-nov-26",
       "type": "tech",
       "status": "new"
+    },
+    {
+      "id": "aws-amazon-connect-customer-resolutions-reinvent-2026",
+      "date": "2026-12-01",
+      "company": "AWS",
+      "headline": "re:Invent: Amazon Connect Customer centers on Resolutions agents, agent evaluation, Predictive Insights (>90% claim); Colleen Aubrey admits early-2026 voice AI 'wasn't good enough'",
+      "url": "https://www.forbes.com/sites/victordey/2026/11/30/aws-gives-connect-customer-a-bigger-role-in-its-enterprise-ai-strategy/",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "alibaba-qwen-audio-3-1-live",
+      "date": "2026-12-01",
+      "company": "Alibaba",
+      "headline": "Qwen-Audio-3.1-Live: full-duplex foreground voice + developer-chosen background reasoning model; ~$0.00071/s, silence reportedly billed; preview, 5 concurrent sessions",
+      "url": "https://i10x.ai/news/qwen-audio-3-1-live-alibaba-full-duplex-voice-pricing-silence-billed",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "egain-amazon-connect-customer-knowledge-agent",
+      "date": "2026-12-01",
+      "company": "eGain",
+      "headline": "eGain knowledge agent for Amazon Connect Customer serves both AI and human agents in the same call",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411796/0/en/egain-for-amazon-connect-customer-brings-trusted-ai-knowledge-to-both-sides-of-the-call.html",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "digitalapplied-sophon-realtime-turn-taking-scorecard",
+      "date": "2026-12-01",
+      "company": "Digital Applied",
+      "headline": "Turn-taking scorecard: Sophon-Realtime ~0.46s median reply, one recording took ~2.4s; small vendor test set",
+      "url": "https://www.digitalapplied.com/blog/voice-agent-turn-taking-test-scorecard",
+      "type": "customer_signal",
+      "status": "new"
     }
   ],
   "themes": [
@@ -3912,8 +3948,13 @@
       "since": "2026-11-30",
       "direction": "up",
       "theme": "Hyperscaler STT now bundles semantic/prosodic turn detection free (AWS Transcribe Turbo ~615ms/5%, Twilio smart turn GA); proprietary turn-detectors must beat the free default on buyers' own audio. Speech translation converges on learned 'when to speak' policies (DeepL Aure v2)."
+    },
+    {
+      "since": "2026-12-01",
+      "direction": "up",
+      "theme": "Talker/thinker split goes native (Qwen-Audio-3.1-Live after Vapi Agent Loop, GPT-Live delegation); incumbents (AWS Aubrey) publicly concede voice quality fell short in production and pivot to selling resolution rate; per-second full-duplex billing that counts silence is an emerging cost trap."
     }
   ],
-  "last_run": "2026-11-30",
+  "last_run": "2026-12-01",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
