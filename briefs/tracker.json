@@ -3716,6 +3716,60 @@
       "url": "https://www.digitalapplied.com/blog/voice-agent-turn-taking-test-scorecard",
       "type": "customer_signal",
       "status": "new"
+    },
+    {
+      "id": "polyai-self-serve-published-pricing",
+      "date": "2026-12-02",
+      "company": "PolyAI",
+      "headline": "PolyAI opens platform/models to self-serve builders with published pricing (~$0.02/min model, ~$0.095/min platform, $49 Essentials); Wren builder agent",
+      "url": "https://www.prnewswire.co.uk/news-releases/polyai-opens-its-voice-platform-and-models-to-the-builders-who-know-their-customers-best-302953597.html",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "aws-reinvent-2026-garman-keynote-bedrock-routing",
+      "date": "2026-12-02",
+      "company": "AWS",
+      "headline": "Garman keynote: no speech model; Bedrock smart routing claims 40-50% cost cut, Ergo open-weight model, Greenlight",
+      "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "aws-quick-voice-mode-preview",
+      "date": "2026-12-02",
+      "company": "AWS",
+      "headline": "Amazon Quick voice mode in preview: answers from email/chat/calendar/files, Kiro handoff",
+      "url": "https://uctoday.com/aws-brings-ai-agents-to-quick-workspaces-and-kiro",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "elevenlabs-healthcare-push",
+      "date": "2026-12-02",
+      "company": "ElevenLabs",
+      "headline": "ElevenLabs healthcare push: Pfizer, AstraZeneca, Banner Health; Angle Health >90% provider calls resolved without transfer",
+      "url": "https://endpoints.news/inside-22b-voice-ai-startup-elevenlabs-push-into-healthcare/",
+      "type": "customer_signal",
+      "status": "new"
+    },
+    {
+      "id": "zadarma-gemini-live-gdpr-voice-agent",
+      "date": "2026-12-02",
+      "company": "Zadarma",
+      "headline": "Zadarma launches GDPR/EU-only Gemini Live 3.8 voice agent with PBX+CRM alongside US-hosted OpenAI agent",
+      "url": "https://globenewswire.com/news-release/2026/12/01/3412634/0/en/gdpr-compliant-ai-voice-agent-with-two-way-calling-pbx-and-crm-launched-by-zadarma.html",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "voicehook-voice-call-coding-agents",
+      "date": "2026-12-02",
+      "company": "Voicehook",
+      "headline": "Show HN: Voicehook lets coding agents join voice calls as participants",
+      "url": "https://github.com/voicehook-ai",
+      "type": "customer_signal",
+      "status": "new"
     }
   ],
   "themes": [
@@ -3753,11 +3807,6 @@
       "since": "2026-10-06",
       "direction": "up",
       "theme": "Cascade bundling: Microsoft pairs streaming STT (~$0.54/hr) with flash TTS on one bill, joining AssemblyAI and LiveKit bundles; single-layer vendors compete with the bundled default, so differentiation must come from hard-slice accuracy, end-of-turn signal, or entity handling."
-    },
-    {
-      "since": "2026-10-12",
-      "direction": "emerging",
-      "theme": "Four quiet cycles: post-DevDay/Microsoft release wave has settled; consolidation (Ultravox, Loophole Labs, ElevenLabs tender) and independent benchmarks are the likeliest next signals."
     },
     {
       "since": "2026-10-13",
@@ -3953,8 +4002,13 @@
       "since": "2026-12-01",
       "direction": "up",
       "theme": "Talker/thinker split goes native (Qwen-Audio-3.1-Live after Vapi Agent Loop, GPT-Live delegation); incumbents (AWS Aubrey) publicly concede voice quality fell short in production and pivot to selling resolution rate; per-second full-duplex billing that counts silence is an emerging cost trap."
+    },
+    {
+      "since": "2026-12-02",
+      "direction": "up",
+      "theme": "Enterprise voice platforms go self-serve with published per-layer pricing (PolyAI: ~$0.02 model / ~$0.095 platform / $0.30 starter) — margin sits in tooling+improvement loop (Wren, Vapi Agent Loop), squeezing standalone eval vendors; hyperscalers productize model routing (Bedrock smart routing) and sell data residency as SKU (Zadarma EU Gemini vs US OpenAI)."
     }
   ],
-  "last_run": "2026-12-01",
+  "last_run": "2026-12-02",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
