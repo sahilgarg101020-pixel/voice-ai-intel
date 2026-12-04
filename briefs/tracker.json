@@ -3833,39 +3833,54 @@
       "url": "https://www.phonearena.com/news/nothings-ear-note-is-coming-for-plaud-and-amazons-bees-recorder-crown_id185058",
       "type": "market",
       "status": "new"
+    },
+    {
+      "id": "microsoft-mai-transcribe-2-5",
+      "date": "2026-12-04",
+      "company": "Microsoft",
+      "headline": "MAI-Transcribe-2.5 public preview: $0.10/hr, 2x faster, 65 langs, 10k keyword biasing; Vercel/OpenRouter day one",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "assertion-ai-caller-screener-public-line",
+      "date": "2026-12-04",
+      "company": "Assertion",
+      "headline": "Free public line challenging anyone to get an AI voice past its call screener; 1 in 127 contact-center calls fraudulent",
+      "url": "https://www.openpr.com/news/4706826/assertion-opens-a-free-public-line-that-dares-anyone-to-get-an-ai",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "arto-ai-seed-ondevice-industrial-voice",
+      "date": "2026-12-04",
+      "company": "Arto AI",
+      "headline": "Seed from Mashup Ventures for offline on-device voice agents in aircraft/defence maintenance (>90% at 90-110dB)",
+      "url": "https://dealroom.co/news/177266-arto-ai-raises-seed-from-mashup-ventures-for-on-device-voice-ai-in-noisy/",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "mistral-voxtral-3-voice-agent-sdk",
+      "date": "2026-12-04",
+      "company": "Mistral",
+      "headline": "Update: Voxtral Transcribe 3 tech deep dive (Dec 1), ~$0.004/min batch, 53 langs",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "type": "tech",
+      "status": "developing"
+    },
+    {
+      "id": "nothing-ear-note-recording-earbuds",
+      "date": "2026-12-04",
+      "company": "Nothing",
+      "headline": "Update: ElevenLabs powers Ear (note) transcription/voice features ahead of Dec 8 launch",
+      "url": "https://gadgets.beebom.com/news/nothing-ear-note-elevenlabs-partnership",
+      "type": "market",
+      "status": "developing"
     }
   ],
   "themes": [
-    {
-      "since": "2026-11-12",
-      "direction": "up",
-      "theme": "Detecting synthetic callers moves from enterprise fraud into public safety (AI voices in 911 swatting). Now converging with identity/age verification (Helix, Nov 16), regulation-driven."
-    },
-    {
-      "since": "2026-11-13",
-      "direction": "up",
-      "theme": "Moat shifts from base model to customer-data improvement loop: ElevenLabs fine-tuning on customer conversations (Nov 11) joins ThunderPhone Zeus / Regal Copilot; STT competition shifts to semantic WER + diarization on messy audio (Scribe v3)."
-    },
-    {
-      "since": "2026-11-13",
-      "direction": "up",
-      "theme": "Voice agents distributed via incumbent marketplaces (Quiq/Synthflow on Zoom, Cresta->Agentforce, dialer-native Convoso/Aircall/Sangoma): context-rich human escalation is the selling point."
-    },
-    {
-      "since": "2026-11-16",
-      "direction": "emerging",
-      "theme": "Assistants get phone lines as a plug-in tool (CALL-E, Google Call for me, Mitra): user-approved call plans + proof-of-outcome; disclosure optional; inbound stacks will need agent-caller handling."
-    },
-    {
-      "since": "2026-11-17",
-      "direction": "up",
-      "theme": "Global platforms buy regional language depth (ElevenLabs-Kotoba >$100M for CJK real-time S2S, after Korea/Karnataka/UK GOV Voice): acquisition is the realistic exit for language-specialist voice stacks."
-    },
-    {
-      "since": "2026-11-17",
-      "direction": "up",
-      "theme": "On-device STT/TTS becomes a free OS primitive (Google ML Kit ~100ms TTS, Apple SpeechAnalyzer, Amazon AZ3): commodity mobile speech APIs squeezed; cloud retains agents, telephony, branded voices."
-    },
     {
       "since": "2026-11-17",
       "direction": "emerging",
@@ -3960,8 +3975,13 @@
       "since": "2026-12-03",
       "direction": "up",
       "theme": "Frontier S2S hits sub-400ms first audio at a flat ~$0.02/min (Gemini 4 Live, 3x faster at same price) — latency/price stops differentiating; critics note speed != full-duplex, so adaptive patience and listener-side end-to-end latency remain the gap. Website voice agents commoditize to free tiers (MentionX, Audiont)."
+    },
+    {
+      "since": "2026-12-04",
+      "direction": "up",
+      "theme": "Batch STT floor hits $0.10/hr (MAI-Transcribe-2.5, ~1/5 of Voxtral 3) with 10k-term biasing standard — transcription minutes are no longer a resale business; value is phone-audio entity accuracy and downstream action. AI-caller screening goes public-challenge (Assertion) and collides with legit agent callers — verified agent-caller identity is an open gap. Paid on-device voice narrows to harsh offline verticals (Arto)."
     }
   ],
-  "last_run": "2026-12-03",
+  "last_run": "2026-12-04",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
