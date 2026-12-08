@@ -3914,6 +3914,69 @@
       "url": "https://alphasignal.ai/news/google-s-gemini-4-live-answers-voice-calls-in-0-39-seconds",
       "type": "tech",
       "status": "developing"
+    },
+    {
+      "id": "fish-audio-s3-pro",
+      "date": "2026-12-08",
+      "company": "Fish Audio",
+      "headline": "Fish Audio S3 Pro TTS for live calls: ~100ms TTFA, 68 langs, $15/1M bytes, LiveKit day-one",
+      "url": "https://fish.audio/s3-pro/",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "zoom-scribe-2-1-pro",
+      "date": "2026-12-08",
+      "company": "Zoom",
+      "headline": "Zoom Scribe 2.1 Pro STT claims #1 on AA/Voice Arena/Sierra; Live WebSocket mode",
+      "url": "https://www.zoom.com/en/ai-research/three-benchmarks-scribe-pro-leads-voice-ai-accuracy/",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "voice-arena-entity-benchmark",
+      "date": "2026-12-08",
+      "company": "Voice Arena",
+      "headline": "Voice Arena entity benchmark: top 76.2% entity accuracy, only 31.9% clips fully correct",
+      "url": "https://digg.com/ai/0cnmetv1",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "salesforce-sov-omni-1-mini",
+      "date": "2026-12-08",
+      "company": "Salesforce",
+      "headline": "SOV-Omni-1-Mini open-weight 31.4B speech-to-tool-call model; 12th overall on tau-Voice 2.0 (44.9%)",
+      "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "deepgram-sagemaker-single-endpoint-voice-agent",
+      "date": "2026-12-08",
+      "company": "Deepgram",
+      "headline": "Deepgram full voice agent (Flux STT, Think-Live, phoneLLM mini, Flux TTS) in one SageMaker endpoint in customer AWS",
+      "url": "https://deepgram.com/blog/deepgram-voice-agent-amazon-sagemaker-ai",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "veris-vamos-bench",
+      "date": "2026-12-08",
+      "company": "Veris AI",
+      "headline": "VAmoS Bench: 3,300 simulated bank calls across 11 voice stacks, checks false action claims and data leaks",
+      "url": "https://neurips.cc/virtual/2026/166975",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "community-fast-llm-still-slow-turns",
+      "date": "2026-12-08",
+      "company": "Community",
+      "headline": "Reddit: fast LLM API still leaves too-long pauses, users hang up; LLM blamed over audio",
+      "url": "https://agihunt.info/en/p/1a2494daa3b74f9b9040bd2ca75",
+      "type": "customer_signal",
+      "status": "new"
     }
   ],
   "themes": [
@@ -4019,10 +4082,15 @@
     },
     {
       "since": "2026-12-07",
+      "direction": "up",
+      "theme": "STT evals move from WER to downstream write-back accuracy (Fish: 83% correct / 9.3% wrong email stored in CRM) — benchmark the outcome, not the transcript. Dec 8: Zoom leads with Voice Arena entity board (76.2% entity acc, only 31.9% clips all-correct) — entity accuracy is the new STT headline metric; confirmation/repair layers are the builder opportunity."
+    },
+    {
+      "since": "2026-12-08",
       "direction": "emerging",
-      "theme": "STT evals move from WER to downstream write-back accuracy (Fish: 83% correct / 9.3% wrong email stored in CRM) — benchmark the outcome, not the transcript."
+      "theme": "Voice agents inside the customer's own infrastructure: Deepgram full agent in one SageMaker endpoint in customer AWS; Salesforce open-weight speech-to-tool-call model (but 12th on tau-Voice). Hybrid routing self-hosted vs frontier is the gap."
     }
   ],
-  "last_run": "2026-12-07",
+  "last_run": "2026-12-08",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
