@@ -3977,6 +3977,60 @@
       "url": "https://agihunt.info/en/p/1a2494daa3b74f9b9040bd2ca75",
       "type": "customer_signal",
       "status": "new"
+    },
+    {
+      "id": "higurashi-haru-122b-a10b-preview",
+      "date": "2026-12-09",
+      "company": "Higurashi",
+      "headline": "Higurashi Haru-122B-A10B-Preview: open-weight Apache-2.0 full-duplex MoE speech model, 133ms frames, single Blackwell GPU; V1+API mid-Dec",
+      "url": "https://www.llmreference.com/model/haru-122b-a10b-preview",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "boson-ai-higgs-tts-3-1",
+      "date": "2026-12-09",
+      "company": "Boson AI",
+      "headline": "Higgs TTS 3.1: streaming-text-in TTS for agents with word timestamps, OpenAI-SDK compatible, ~$14/1M chars, weights apparently closed; Higgs-Multilingual 110-lang benchmark",
+      "url": "https://www.llmreference.com/model/higgs-tts-3-1",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "fireworks-specialized-intelligence-index-voice-agents",
+      "date": "2026-12-09",
+      "company": "Fireworks AI",
+      "headline": "Fireworks Specialized Intelligence Index adds voice-agents section: 9 third-party benchmarks (Sierra tau-Voice, ServiceNow, Bluejay, Cekura, Retell) under one harness",
+      "url": "https://fireworks.ai/specialized-intelligence-index/voice-agents",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "vapi-recording-replay-simulations",
+      "date": "2026-12-09",
+      "company": "Vapi",
+      "headline": "Vapi recording-replay simulations: replay real call recordings, deterministic WER + key-value exact/near/missed scoring to A/B STT vendors",
+      "url": "https://docs.vapi.ai/observability/simulations-recording-replay",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "color-12-5m-seed-voice-assistant",
+      "date": "2026-12-09",
+      "company": "Color",
+      "headline": "Color launches everyday-task voice assistant with $12.5M seed (Axios Pro)",
+      "url": "https://axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "gradium-new-default-tts-dec-2026",
+      "date": "2026-12-09",
+      "company": "Gradium",
+      "headline": "Update: Gradium new default TTS adds inaudible marker to generated speech",
+      "url": "https://voice-ai-newsletter.krisp.ai/p/ten-new-speech-models-released",
+      "type": "tech",
+      "status": "developing"
     }
   ],
   "themes": [
@@ -4083,14 +4137,19 @@
     {
       "since": "2026-12-07",
       "direction": "up",
-      "theme": "STT evals move from WER to downstream write-back accuracy (Fish: 83% correct / 9.3% wrong email stored in CRM) — benchmark the outcome, not the transcript. Dec 8: Zoom leads with Voice Arena entity board (76.2% entity acc, only 31.9% clips all-correct) — entity accuracy is the new STT headline metric; confirmation/repair layers are the builder opportunity."
+      "theme": "STT evals move from WER to downstream write-back accuracy (Fish: 83% correct / 9.3% wrong email stored in CRM) — benchmark the outcome, not the transcript. Dec 8: Zoom leads with Voice Arena entity board (76.2% entity acc, only 31.9% clips all-correct) — entity accuracy is the new STT headline metric; confirmation/repair layers are the builder opportunity. Dec 9: Fireworks index runs owner-built voice benchmarks under one harness (pass = outcome + saved data); Vapi recording replay lets customers score STT on own calls — vendor leaderboards lose weight."
     },
     {
       "since": "2026-12-08",
       "direction": "emerging",
       "theme": "Voice agents inside the customer's own infrastructure: Deepgram full agent in one SageMaker endpoint in customer AWS; Salesforce open-weight speech-to-tool-call model (but 12th on tau-Voice). Hybrid routing self-hosted vs frontier is the gap."
+    },
+    {
+      "since": "2026-12-09",
+      "direction": "emerging",
+      "theme": "Open full-duplex scales up (Higurashi Haru 4B -> 122B-A10B Apache 2.0, single Blackwell GPU) while TTS labs close weights once commercial (Boson Higgs 3 open -> 3.1 API-only); TTS word timestamps for barge-in truth become a buying criterion."
     }
   ],
-  "last_run": "2026-12-08",
+  "last_run": "2026-12-09",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
