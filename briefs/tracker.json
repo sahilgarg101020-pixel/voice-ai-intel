@@ -4031,6 +4031,60 @@
       "url": "https://voice-ai-newsletter.krisp.ai/p/ten-new-speech-models-released",
       "type": "tech",
       "status": "developing"
+    },
+    {
+      "id": "korea-ai-agent-call-blocks",
+      "date": "2026-12-10",
+      "company": "Korea (SKT/KT/LG U+/Naver/KCA)",
+      "headline": "Korean carriers, Naver and Korea Consumer Agency refuse customer-service/case calls from AI agents acting for users (Pickle ~700k users); KCA guideline Dec 7; govt guidelines by year-end",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261209/ai-agents-bring-convenience-to-consumers-headaches-to-businesses-government",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "date": "2026-12-10",
+      "company": "Cohere",
+      "headline": "Cohere Transcribe 2 (2B) + Nano (450M) open-weight Apache-2.0 ASR, 14 langs, word timestamps, ~30% fewer EN errors; no streaming/diarization",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "google-gemini-glasses-launch",
+      "date": "2026-12-10",
+      "company": "Google",
+      "headline": "Gemini audio-only glasses on sale Dec 10 at $395, custom Gemini Live, live translation US/Korea first",
+      "url": "https://gcn.com/google-gemini-smart-glasses-launch/23810/",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "tuner-pre-seed",
+      "date": "2026-12-10",
+      "company": "Tuner",
+      "headline": "Egypt-founded Tuner raises $1.5M pre-seed (Alchemist) for voice-agent testing",
+      "url": "https://menastartupdigest.com/egyptian-founded-tuner-raises-1-5m-to-test-voice-ai-agents",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "answerconnect-ai-agent-survey-2026",
+      "date": "2026-12-10",
+      "company": "AnswerConnect",
+      "headline": "Survey n=6,000: 59% find AI CS agents frustrating (54% prior year), 31% would hang up, 34% say rarely/never resolves",
+      "url": "https://cybernews.com/ai-news/americans-war-on-ai-agents-customer-service/",
+      "type": "customer_signal",
+      "status": "new"
+    },
+    {
+      "id": "color-seed",
+      "date": "2026-12-10",
+      "company": "Color",
+      "headline": "Update: Color seed led by NFX with a16z speedrun",
+      "url": "https://dealroom.co/news/180093-voice-ai-startup-color-launches-with-12-5m-seed/",
+      "type": "funding",
+      "status": "developing"
     }
   ],
   "themes": [
@@ -4132,7 +4186,7 @@
     {
       "since": "2026-12-04",
       "direction": "up",
-      "theme": "Batch STT floor hits $0.10/hr (MAI-Transcribe-2.5, ~1/5 of Voxtral 3) with 10k-term biasing standard — transcription minutes are no longer a resale business; value is phone-audio entity accuracy and downstream action. AI-caller screening goes public-challenge (Assertion) and collides with legit agent callers — verified agent-caller identity is an open gap. Paid on-device voice narrows to harsh offline verticals (Arto)."
+      "theme": "Batch STT floor hits $0.10/hr (MAI-Transcribe-2.5, ~1/5 of Voxtral 3) with 10k-term biasing standard — transcription minutes are no longer a resale business; value is phone-audio entity accuracy and downstream action. AI-caller screening goes public-challenge (Assertion) and collides with legit agent callers — verified agent-caller identity is an open gap. Paid on-device voice narrows to harsh offline verticals (Arto). Dec 10: Cohere Transcribe 2/Nano Apache-2.0 (no streaming) makes batch STT self-hostable."
     },
     {
       "since": "2026-12-07",
@@ -4148,8 +4202,13 @@
       "since": "2026-12-09",
       "direction": "emerging",
       "theme": "Open full-duplex scales up (Higurashi Haru 4B -> 122B-A10B Apache 2.0, single Blackwell GPU) while TTS labs close weights once commercial (Boson Higgs 3 open -> 3.1 API-only); TTS word timestamps for barge-in truth become a buying criterion."
+    },
+    {
+      "since": "2026-12-10",
+      "direction": "emerging",
+      "theme": "Consumer calling agents hit an access wall, not a quality wall: Korea carriers/Naver/KCA refuse AI-agent callers and call the human back (Pickle). Verifiable delegation credentials (who authorized, what scope) machine-checkable by the business's own agent are the missing layer; regulators (Korea guidelines, FCC TCPA) may define it first."
     }
   ],
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-10",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
