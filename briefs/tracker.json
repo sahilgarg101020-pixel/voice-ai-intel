@@ -4130,6 +4130,60 @@
       "url": "",
       "type": "market",
       "status": "new"
+    },
+    {
+      "id": "openai-gpt-6-3-astra-native-audio",
+      "date": "2026-12-14",
+      "company": "OpenAI",
+      "headline": "GPT-6.3 Astra (Dec 11): first flagship with native audio/video input; API input_audio, ~20-min clip cap, ~1,200 tokens/min audio, text out, $8/$40 unchanged",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "elevenlabs-elevenagents-memory-routines",
+      "date": "2026-12-14",
+      "company": "ElevenLabs",
+      "headline": "ElevenAgents Memory (private beta, structured per-customer record across calls) and Routines (public beta, webhook/schedule/post-call workflows), Dec 8",
+      "url": "https://elevenlabs.io/blog/memory-and-routines",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "thread-ai-caller-identification",
+      "date": "2026-12-14",
+      "company": "Thread",
+      "headline": "Thread overflow voice agent adds AI caller identification mode (asks unknown callers for name/company) — business-side agent-caller handling",
+      "url": "https://docs.getthread.com/ai-agents/voice-ai-changelog",
+      "type": "customer_signal",
+      "status": "new"
+    },
+    {
+      "id": "google-gemini-live-type-mid-session-test",
+      "date": "2026-12-14",
+      "company": "Google",
+      "headline": "Gemini Live testing a text field mid-session (build 17.78.14), flag-gated, no rollout date",
+      "url": "https://www.androidheadlines.com/?p=1326882",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "auravoce-800k-seed-sequoia",
+      "date": "2026-12-14",
+      "company": "Auravoce",
+      "headline": "Auravoce reportedly $800k seed led by Sequoia; SMB inbound receptionist, claims 4,800 businesses / 12M min/mo (single source, unverified)",
+      "url": "https://dealroom.co/news/180337-auravoce-raises-800k-seed-from-sequoia-for-small-business-voice-ai/",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "korea-ai-agent-call-blocks",
+      "date": "2026-12-14",
+      "company": "Korea / Pickle",
+      "headline": "Update: presidential office (Dec 11) interim rules by year-end requiring AI callers to self-identify and protecting call-center workers; pharmacists report Pickle stock-check call flood",
+      "url": "https://www.koreajoongangdaily.com/korea/when-ai-comes-calling-blue-house-to-draw-up-rules-to-protect-public-call-center-workers/13019456",
+      "type": "market",
+      "status": "developing"
     }
   ],
   "themes": [
@@ -4262,8 +4316,18 @@
       "since": "2026-12-11",
       "direction": "up",
       "theme": "Split voice/reasoning architecture is standard (Maven 2.0, GPT Live delegation, Deepgram defer-until-EOT); the hard part is the handoff between the two models (filler speech, cancelling on barge-in)."
+    },
+    {
+      "since": "2026-12-14",
+      "direction": "emerging",
+      "theme": "Frontier reasoning models now hear audio natively (GPT-6.3 Astra, after Gemini/MAI transcribe pushes): the delegated reasoning layer can take raw caller audio, not just transcripts, which is cheap (~1.2k tok/min) but not realtime."
+    },
+    {
+      "since": "2026-12-14",
+      "direction": "up",
+      "theme": "Cross-call customer memory becomes a platform feature (ElevenAgents Memory, DevRev); open gap is governance: consent-scoped retention, caller visibility/deletion, staleness."
     }
   ],
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-14",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
