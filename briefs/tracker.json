@@ -4184,6 +4184,42 @@
       "url": "https://www.koreajoongangdaily.com/korea/when-ai-comes-calling-blue-house-to-draw-up-rules-to-protect-public-call-center-workers/13019456",
       "type": "market",
       "status": "developing"
+    },
+    {
+      "id": "google-gemini-agent-tab-business-calling",
+      "date": "2026-12-15",
+      "company": "Google",
+      "headline": "Redesigned free Gemini agent (Agent tab) rolls out Dec 14 in US/CA/AU/KR: shops, schedules, phones businesses; Call for Me goes free/mass-market; mandatory AI + recorded-line disclosure, personal-use only",
+      "url": "https://stockanalysis.com/news/google-gemini-agent-shops-calls-businesses/",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "elevenlabs-bengaluru-office-india-usage",
+      "date": "2026-12-15",
+      "company": "ElevenLabs",
+      "headline": "First India office opens in Bengaluru; reported 16x India usage to ~80M min/yr, Indic ~half; $5.5M credits to 1,000 Karnataka startups",
+      "url": "https://analyticsindiamag.com/ai-news/elevenlabs-opens-bengaluru-office-pledges-55-mn-in-ai-credits-for-1000-karnataka-startups",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "boss-wallah-voxta-acquisition",
+      "date": "2026-12-15",
+      "company": "Boss Wallah",
+      "headline": "Boss Wallah acquires Voxta (Indian-language ASR/conversational AI) to integrate into Boss1",
+      "url": "https://tripurastarnews.com/boss-wallah-acquires-award-winning-voxta-adding-indian-language-voice-ai-to-its-21m-strong-media-and-production-arms",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "community-smb-agent-caller-positive",
+      "date": "2026-12-15",
+      "company": "Community",
+      "headline": "SMB e-bike shop owner: 1-2 agent calls/week, quick and responsive, wants agents to disclose builder",
+      "url": "https://findskill.ai/blog/ai-assistant-calls-your-front-desk-restaurant-salon-dental-auto-2026/",
+      "type": "customer_signal",
+      "status": "new"
     }
   ],
   "themes": [
@@ -4326,8 +4362,13 @@
       "since": "2026-12-14",
       "direction": "up",
       "theme": "Cross-call customer memory becomes a platform feature (ElevenAgents Memory, DevRev); open gap is governance: consent-scoped retention, caller visibility/deletion, staleness."
+    },
+    {
+      "since": "2026-12-15",
+      "direction": "up",
+      "theme": "Agent callers hit consumer scale (Gemini free agent calling in 4 countries, OpenAI Dots, Pickle): mandatory disclosure lines create a detectable handshake; opportunity = inbound agents that detect agent callers and switch to structured agent-to-agent mode."
     }
   ],
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
