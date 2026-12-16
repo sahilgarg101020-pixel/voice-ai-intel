@@ -4220,6 +4220,51 @@
       "url": "https://findskill.ai/blog/ai-assistant-calls-your-front-desk-restaurant-salon-dental-auto-2026/",
       "type": "customer_signal",
       "status": "new"
+    },
+    {
+      "id": "openai-skydive-voice-computer-use",
+      "date": "2026-12-16",
+      "company": "OpenAI",
+      "headline": "OpenAI Skydive: real-time voice/text computer control on Mac, 10x faster, Pro/Business Premium, ex-EEA",
+      "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "elevenlabs-dubbing-v2-5",
+      "date": "2026-12-16",
+      "company": "ElevenLabs",
+      "headline": "ElevenLabs Dubbing v2.5 reportedly adds singing in 90+ languages (single source)",
+      "url": "https://aiweekly.co/alerts/elevenlabs-ships-dubbing-v25-says-it-can-sing-in-90-languages",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "neurotechnology-sdk-2027-1-tts-stt",
+      "date": "2026-12-16",
+      "company": "Neurotechnology",
+      "headline": "Neurotechnology AI SDK 2027.1 adds on-prem TTS and real-time diarized transcription",
+      "url": "https://signalnewsbinghamton.com/press-releases/168524/neurotechnology-expands-its-ai-sdk-with-text-to-speech-real-time-transcription-and-new-languages/",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "elevenx-voice-ai-education-report",
+      "date": "2026-12-16",
+      "company": "ElevenX Capital",
+      "headline": "ElevenX report: education voice AI must move past chatbots to authentication/integration",
+      "url": "https://tribuneindia.com/news/multilingual-voice-ai/voice-ai-in-education-needs-to-move-beyond-chatbots-focus-on-authentication-and-infrastructure-report",
+      "type": "founder_take",
+      "status": "new"
+    },
+    {
+      "id": "viticci-shipper-skydive-reaction",
+      "date": "2026-12-16",
+      "company": "Community",
+      "headline": "Viticci: most impressive computer-use demo; Shipper/CNET skeptical on always-listening cost and adoption",
+      "url": "https://www.cultofmac.com/news/openai-skydive-ai-agent-on-mac-demo",
+      "type": "customer_signal",
+      "status": "new"
     }
   ],
   "themes": [
@@ -4367,8 +4412,13 @@
       "since": "2026-12-15",
       "direction": "up",
       "theme": "Agent callers hit consumer scale (Gemini free agent calling in 4 countries, OpenAI Dots, Pickle): mandatory disclosure lines create a detectable handshake; opportunity = inbound agents that detect agent callers and switch to structured agent-to-agent mode."
+    },
+    {
+      "since": "2026-12-16",
+      "direction": "emerging",
+      "theme": "Voice becomes the control surface for acting agents (OpenAI Skydive, Gemini Agent tab): latency over accuracy, barge-in must cancel actions not just audio, always-listening state is billed, voice-triggered actions are a new attack surface; giants launch ex-EU/UK first, leaving room for sovereign stacks."
     }
   ],
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-16",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
