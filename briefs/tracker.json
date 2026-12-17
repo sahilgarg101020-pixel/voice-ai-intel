@@ -4265,6 +4265,51 @@
       "url": "https://www.cultofmac.com/news/openai-skydive-ai-agent-on-mac-demo",
       "type": "customer_signal",
       "status": "new"
+    },
+    {
+      "id": "google-gemini-live-duplex-1",
+      "date": "2026-12-17",
+      "company": "Google",
+      "headline": "Gemini Live Duplex 1 (full-duplex, $0.09/min session-billed incl. silence, 50-session cap) + Gemini Live 1 (70+ langs, token-billed)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "soniox-stt-v6",
+      "date": "2026-12-17",
+      "company": "Soniox",
+      "headline": "Soniox STT v6 agent-text echo cancellation; v5 retired Dec 15 with auto-route",
+      "url": "https://soniox.com/blog/soniox-stt-v6",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "agentphone-4-5m-seed",
+      "date": "2026-12-17",
+      "company": "AgentPhone",
+      "headline": "AgentPhone $4.5M seed: phone numbers/voice/messaging API for agents, carrier ambitions",
+      "url": "https://dataphoenix.info/news/agentphone-4-5-million-seed-round",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "elevenlabs-elevencreative-mcp-chatgpt",
+      "date": "2026-12-17",
+      "company": "ElevenLabs",
+      "headline": "ElevenCreative MCP in ChatGPT apps directory",
+      "url": "https://elevenlabs.io/docs/eleven-creative/mcp",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "community-duplex-silence-billing-critique",
+      "date": "2026-12-17",
+      "company": "Community",
+      "headline": "Developers: turn-based agents shouldn't pay duplex premium for silence",
+      "url": "https://dev.to/euk_ela_a3e7ed01aa3f7314e/gemini-live-1-bills-tokens-duplex-1-bills-silence-two-voice-meters-4x-apart-321d",
+      "type": "customer_signal",
+      "status": "new"
     }
   ],
   "themes": [
@@ -4417,8 +4462,13 @@
       "since": "2026-12-16",
       "direction": "emerging",
       "theme": "Voice becomes the control surface for acting agents (OpenAI Skydive, Gemini Agent tab): latency over accuracy, barge-in must cancel actions not just audio, always-listening state is billed, voice-triggered actions are a new attack surface; giants launch ex-EU/UK first, leaving room for sovereign stacks."
+    },
+    {
+      "since": "2026-12-17",
+      "direction": "emerging",
+      "theme": "Full duplex arrives in production APIs with an honest silence meter (Gemini Live Duplex 1 $0.09/min session-billed, 50-session cap vs token-billed Live 1 ~4x cheaper): route duplex only where overlap matters (tutoring, live video, companionship), keep phone CX on cascades/turn-based S2S; silence ratio becomes a cost KPI. STT absorbs self-echo cancellation via agent text (Soniox v6)."
     }
   ],
-  "last_run": "2026-12-16",
+  "last_run": "2026-12-17",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
