@@ -4310,13 +4310,76 @@
       "url": "https://dev.to/euk_ela_a3e7ed01aa3f7314e/gemini-live-1-bills-tokens-duplex-1-bills-silence-two-voice-meters-4x-apart-321d",
       "type": "customer_signal",
       "status": "new"
+    },
+    {
+      "id": "meta-muse-realtime-voice-api",
+      "date": "2026-12-18",
+      "company": "Meta",
+      "headline": "Muse Realtime Voice opens to developers via Meta Model API/LiveKit/Pipecat at ~$0.02/min session time (silence billed), voice frontend delegates tools/reasoning to client- or server-side text backend; self-reported AA S2S 87; 11 languages",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "speechify-voice-cloning-safeguards-hassan-probe",
+      "date": "2026-12-18",
+      "company": "Speechify",
+      "headline": "Speechify pulls consumer voice cloning (developer-only), 1,600+ official no-go list, geofencing, consent check + detector after Sen. Hassan probe; Hassan drafting FTC voice-cloning anti-fraud bill",
+      "url": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "testmu-venus-voice-test-caller",
+      "date": "2026-12-18",
+      "company": "TestMu AI",
+      "headline": "TestMu AI Venus: 300M TTS trained from scratch to simulate difficult callers (20 accents, emotion intensity, nonverbal), default telephony-robust watermark; internal only",
+      "url": "https://www.uniindia.com/press-releases/testmu-ai-builds-venus-an-in-house-voice-llm-that-gives-voice-agents-realistic-callers-to-test-again/274855",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "superdial-38-5m-series-b",
+      "date": "2026-12-18",
+      "company": "SuperDial",
+      "headline": "SuperDial raises $38.5M Series B (equity+debt) for healthcare RCM payer-call voice agents; 10M+ insurer calls",
+      "url": "https://globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "blynt-6m-preseed",
+      "date": "2026-12-18",
+      "company": "Blynt",
+      "headline": "Blynt (Paris) $6M pre-seed led by Daphni: train/eval/deploy company-owned voice models on own audio",
+      "url": "https://slator.com/paris-startup-blynt-voice-ai-funding/",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "vaani-ai-1m-bajaj-finance",
+      "date": "2026-12-18",
+      "company": "Vaani AI",
+      "headline": "Vaani AI (Bengaluru) $1M from Bajaj Finance for full-duplex speech model claiming ~20x less data",
+      "url": "https://www.ciol.com/funding-acquistion-merger/bajaj-finance-invests-1-million-vaani-ai-speech-models-12910422",
+      "type": "funding",
+      "status": "new"
+    },
+    {
+      "id": "deepgram-daily-pipecat-acquisition",
+      "date": "2026-12-18",
+      "company": "Deepgram",
+      "headline": "Update: Pipecat PyPI downloads +57% since Deepgram deal vs LiveKit Agents +6%",
+      "url": "https://fourweekmba.com/ai-pipecat-downloads-up-57-since-deepgram-deal-livekit-up-6",
+      "type": "market",
+      "status": "developing"
     }
   ],
   "themes": [
     {
       "since": "2026-11-17",
       "direction": "emerging",
-      "theme": "Voice provenance liability: Greene v Google NotebookLM survives demurrer + SAG-AFTRA 2026 animation AI terms + EU Art. 50 — default/stock voices need documented provenance."
+      "theme": "Voice provenance liability: Greene v Google NotebookLM survives demurrer + SAG-AFTRA 2026 animation AI terms + EU Art. 50 — default/stock voices need documented provenance. Dec 18: Speechify restricts cloning to developers + no-go lists/geofencing after Hassan probe; FTC voice-cloning bill being drafted."
     },
     {
       "since": "2026-11-18",
@@ -4467,8 +4530,13 @@
       "since": "2026-12-17",
       "direction": "emerging",
       "theme": "Full duplex arrives in production APIs with an honest silence meter (Gemini Live Duplex 1 $0.09/min session-billed, 50-session cap vs token-billed Live 1 ~4x cheaper): route duplex only where overlap matters (tutoring, live video, companionship), keep phone CX on cascades/turn-based S2S; silence ratio becomes a cost KPI. STT absorbs self-echo cancellation via agent text (Soniox v6)."
+    },
+    {
+      "since": "2026-12-18",
+      "direction": "up",
+      "theme": "Voice-frontend / reasoning-backend split becomes the default S2S architecture (Meta Muse Realtime Voice client/server delegation, GPT-Live & Duplex 1 billing reasoning separately); session-time meters that bill silence (Duplex 1 $0.09, Muse $0.02) make per-resolved-call costing essential for hold-heavy workflows."
     }
   ],
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-18",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
