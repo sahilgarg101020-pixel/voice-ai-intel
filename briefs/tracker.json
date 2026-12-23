@@ -4526,6 +4526,87 @@
       "url": "https://agihunt.info/en/p/1a296bbd4318094b625659f38a5",
       "type": "market",
       "status": "developing"
+    },
+    {
+      "id": "mistral-voxtral-3-1",
+      "date": "2026-12-23",
+      "company": "Mistral",
+      "headline": "Voxtral 3.1: 4 models in preview; TTS #3 Provider Voice Arena (1344) at $13/1M chars, #10 on clones; 37% claim vs Scribe v3 reverses on AA-WER",
+      "url": "https://www.orcarouter.ai/blog/voxtral-mini-tts-3-1-voice-arena-rank",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "livekit-agent-evals",
+      "date": "2026-12-23",
+      "company": "LiveKit",
+      "headline": "Agent Evals GA (~Dec 10) + MCP server + CLI 3.0; free until early 2027",
+      "url": "https://livekit.com/blog/introducing-agent-evals",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "vapi-evals-per-turn-pricing",
+      "date": "2026-12-23",
+      "company": "Vapi",
+      "headline": "Evals billed $0.005/turn plus model/tool costs, scheduled from Dec 15 (was $0.0005/run per docs PR)",
+      "url": "https://docs.vapi.ai/whats-new/2026/11/30",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "academic-ermis-voice-cpu-telephone",
+      "date": "2026-12-23",
+      "company": "Academic (Ermis Voice)",
+      "headline": "CPU-only phone listening/turn-taking layer at $0.0002-0.0014/min, Brazilian Portuguese",
+      "url": "https://arxiv.org/abs/2612.12906",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "academic-liveact-agentic-full-duplex",
+      "date": "2026-12-23",
+      "company": "Academic (LiveAct)",
+      "headline": "Agentic full-duplex on MiniCPM-o 4.5 with 1,082h speech, 1.32% trainable params",
+      "url": "https://arxiv.org/abs/2612.32383",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "community-phantom-booking-confirmation",
+      "date": "2026-12-23",
+      "company": "Community / Show HN",
+      "headline": "Agents say 'booked' with empty calendar; Retell+Postgres demo confirms only from verified read-back",
+      "url": "https://news.ycombinator.com/item?id=50994638",
+      "type": "customer_signal",
+      "status": "new"
+    },
+    {
+      "id": "hashed-vooy-calling-agent",
+      "date": "2026-12-23",
+      "company": "Hashed",
+      "headline": "Reporter test: Vooy phones NY hotel, deposit recharged in 1m43s; wrong-year calendar error",
+      "url": "https://en.sedaily.com/finance/2026/12/23/hasheds-ai-agent-vooy-calls-us-hotels-books-lunches",
+      "type": "customer_signal",
+      "status": "new"
+    },
+    {
+      "id": "korea-ai-agent-call-blocks",
+      "date": "2026-12-23",
+      "company": "Korea (NHIS union / restaurants)",
+      "headline": "Update: 88.8% of 439 NHIS counselors report AI-agent calls, 82.7% fear blame; restaurants stop AI reservations; interim rules due year-end",
+      "url": "https://www.koreaherald.com/article/10969870",
+      "type": "customer_signal",
+      "status": "developing"
+    },
+    {
+      "id": "cartesia-managed-agents-price-cut-003",
+      "date": "2026-12-23",
+      "company": "Cartesia",
+      "headline": "Update: second source says $0.03/min rate ends Dec 31, reverting to $0.06; pricing page shows no end date",
+      "url": "https://www.toolcolumn.com/tools/cartesia",
+      "type": "market",
+      "status": "developing"
     }
   ],
   "themes": [
@@ -4587,7 +4668,7 @@
     {
       "since": "2026-11-25",
       "direction": "emerging",
-      "theme": "Self-improving loop moves into the platform (Vapi Agent Loop: observe\u2192propose\u2192simulate\u2192traffic-split\u2192rollback), after Coval+Phonely partnership; standalone eval vendors compete with a bundled feature, and the scarce input is a CRM business-outcome signal. Gartner's routing-to-resolution framing (fast tier vs reasoning tier) mirrors builder practice; full-duplex (Boson, Block Dessa) remains preview-only."
+      "theme": "Self-improving loop moves into the platform (Vapi Agent Loop: observe\u2192propose\u2192simulate\u2192traffic-split\u2192rollback), after Coval+Phonely partnership; standalone eval vendors compete with a bundled feature, and the scarce input is a CRM business-outcome signal. Gartner's routing-to-resolution framing (fast tier vs reasoning tier) mirrors builder practice; full-duplex (Boson, Block Dessa) remains preview-only. Dec 23: LiveKit Agent Evals GA + coding-agent PR loop (free until early 2027); Vapi evals go per-turn ($0.005) - eval volume becomes a cost line."
     },
     {
       "since": "2026-11-26",
@@ -4703,8 +4784,13 @@
       "since": "2026-12-22",
       "direction": "emerging",
       "theme": "Stop talking != stop doing: under voice/reasoning delegation, cancelling in-flight work and rejecting stale results is the app backend's job (WebRTC.ventures 43/46); time to grounded answer (5.8s) replaces time to first word (1.55s) as the honest latency metric; approvals for voice-triggered actions stay on screen."
+    },
+    {
+      "since": "2026-12-23",
+      "direction": "emerging",
+      "theme": "Preset TTS quality commoditizes (Voxtral 3.1 ties Eleven v4 at a fraction of the price) while clone quality still separates vendors; proof of completed action (write, read back, then confirm) emerges as a sellable reliability feature."
     }
   ],
-  "last_run": "2026-12-22",
+  "last_run": "2026-12-23",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
