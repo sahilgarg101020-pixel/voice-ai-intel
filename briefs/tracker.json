@@ -4697,6 +4697,69 @@
       "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
       "type": "market",
       "status": "developing"
+    },
+    {
+      "id": "avartha-ava",
+      "date": "2026-12-25",
+      "company": "Avartha",
+      "headline": "$7M Air Street-led round (Dec 22); Ava cascaded open-model agent, $2.50/hr, 87.3% tau-Voice claim; Oct submission 80.4%, pass^3 50.9% retail",
+      "url": "https://press.airstreet.com/p/our-investment-in-avartha",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "neuphonic-neutts-mini-1",
+      "date": "2026-12-25",
+      "company": "Neuphonic",
+      "headline": "NeuTTS Mini 1 (Dec 22): 80MB on-device TTS, 9 langs, 47ms on Android, paid license at $1M+ revenue",
+      "url": "https://github.com/neuphonic/neutts/releases/tag/v2.0.0",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "academic-duplexcua-bench",
+      "date": "2026-12-25",
+      "company": "Academic",
+      "headline": "DuplexCUA-Bench: 58.3% pass with opening correction vs 26.3% mid-task; cascade best action adjustment 60.0%",
+      "url": "https://arxiv.org/abs/2612.32416",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "anthropic-claude-voice-mode-50-languages-quick-write",
+      "date": "2026-12-25",
+      "company": "Anthropic",
+      "headline": "Claude voice mode 15->50 languages, live translation, Quick Write desktop dictation beta (Dec 17)",
+      "url": "https://stockanalysis.com/news/anthropic-claude-quick-write-voice-dictation/",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "elevenlabs-synthetic-human-voice-guardrails",
+      "date": "2026-12-25",
+      "company": "ElevenLabs",
+      "headline": "ElevenAgents synthetic/human voice guardrails end calls (Dec 14); off by default, incompatible with zero retention",
+      "url": "https://elevenlabs.io/docs/changelog/2026/12/14",
+      "type": "tech",
+      "status": "new"
+    },
+    {
+      "id": "polyai-pge-cipa-suit",
+      "date": "2026-12-25",
+      "company": "PolyAI",
+      "headline": "Wagnor v. PolyAI/PG&E (Oct 2026): proposed CIPA class action over undisclosed AI vendor on calls",
+      "url": "https://www.courthousenews.com/californians-accuse-pge-of-violating-privacy-by-routing-calls-through-ai/",
+      "type": "market",
+      "status": "new"
+    },
+    {
+      "id": "ziro-elevator-80752-calls-prediction",
+      "date": "2026-12-25",
+      "company": "ZIRO",
+      "headline": "CEO: elevator phone logged 80,752 calls; 2027 voice AI failures will come from telephony setup and usage billing",
+      "url": "https://goziro.com/blog/voice-ai-predictions-2027",
+      "type": "founder_take",
+      "status": "new"
     }
   ],
   "themes": [
@@ -4889,8 +4952,18 @@
       "since": "2026-12-24",
       "direction": "emerging",
       "theme": "Outbound AI-voice TCPA suits target number provenance (loanDepot \"Lindsay\"): shared suppression across humans/agents/caller IDs plus number-source audit trail become sellable compliance features."
+    },
+    {
+      "since": "2026-12-25",
+      "direction": "emerging",
+      "theme": "Cascades fight back on owned inference (Avartha forks live calls; a Qwen cascade leads DuplexCUA mid-task adjustment at 60.0% but at 13.4s median): changing course mid-task and ignoring irrelevant speech are separate skills no system yet combines."
+    },
+    {
+      "since": "2026-12-25",
+      "direction": "emerging",
+      "theme": "Caller-identity checks reach agent platforms (ElevenLabs synthetic/human guardrails) while disclosure suits reach vendors (PolyAI/PG&E): policy for legitimate AI callers and naming the AI vendor are the open gaps."
     }
   ],
-  "last_run": "2026-12-24",
+  "last_run": "2026-12-25",
   "notes": "Dedupe key = normalized headline/url. reported_items entry: {id, date, company, headline, url, type, status}. type = tech | customer_signal | founder_take | market | funding. status = new | developing | closed. themes = rolling directional observations; direction = up | down | emerging | watch."
 }
